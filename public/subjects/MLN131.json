@@ -1,0 +1,513 @@
+{
+  "title": "Chủ nghĩa Mác - Lênin - Câu hỏi trắc nghiệm",
+  "description": "Bộ câu hỏi trắc nghiệm về Chủ nghĩa Mác - Lênin",
+  "totalQuestions": 100,
+  "questions": [
+    {
+      "id": 1,
+      "text": "Giai cấp công nhân hình thành và phát triển mạnh trong xã hội nào:",
+      "options": [
+        "Xã hội chiếm hữu nô lệ",
+        "Xã hội phong kiến",
+        "Xã hội tư bản chủ nghĩa",
+        "Xã hội xã hội chủ nghĩa"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 2,
+      "text": "Chính sách cộng sản thời chiến ở Nga được thực hiện trong thời gian nào?",
+      "options": [
+        "Từ năm 1917 đến năm 1920",
+        "Từ năm 1917 đến năm 1921",
+        "Từ năm 1918 đến năm 1921",
+        "Từ năm 1918 đến năm 1922"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 3,
+      "text": "Tư tưởng dân chủ đầu tiên xuất hiện khi nào?",
+      "options": [
+        "Thế kỷ thứ VIII trước công nguyên",
+        "Thế kỷ thứ VII trước công nguyên",
+        "Thế kỷ thứ VI trước công nguyên",
+        "Thế kỷ thứ V trước công nguyên"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 4,
+      "text": "Yếu tố nào giữ vai trò quyết định nhất đối với tính cách mạng triệt để nhất của giai cấp công nhân:",
+      "options": [
+        "Bị bóc lột nặng nề nhất trong chủ nghĩa tư bản",
+        "Bị áp bức nặng nề nhất",
+        "Nghèo khổ nhất trong chủ nghĩa tư bản",
+        "Đại diện cho xã hội tương lai"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 5,
+      "text": "Dân chủ xã hội chủ nghĩa đầu tiên xuất hiện ở nước nào?",
+      "options": [
+        "Pháp",
+        "Đức",
+        "Nga",
+        "Liên Xô"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 6,
+      "text": "Liên Xô được thành lập khi nào?",
+      "options": [
+        "Năm 1920",
+        "Năm 1921",
+        "Năm 1922",
+        "Năm 1923"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 7,
+      "text": "Giai cấp công nhân ở các nước tư bản chủ nghĩa:",
+      "options": [
+        "Không bị bóc lột",
+        "Vẫn bị bóc lột như trước đây",
+        "Bị bóc lột ít hơn trước đây",
+        "Bị bóc lột nặng nề hơn trước đây"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 8,
+      "text": "Dân chủ xã hội chủ nghĩa vừa mang tính...vừa mang tính...vừa mang tính...",
+      "options": [
+        "Dân tộc...giai cấp...nhân loại",
+        "Dân tộc...nhân loại...giai cấp",
+        "Giai cấp...dân tộc...nhân loại",
+        "Giai cấp...dân tộc...nhân dân"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 9,
+      "text": "Hệ thống các nước xã hội chủ nghĩa được hình thành khi nào?",
+      "options": [
+        "Trước chiến tranh thế giới thứ hai",
+        "Trong chiến tranh thế giới thứ hai",
+        "Ngay sau chiến tranh thế giới thứ hai",
+        "Vào những năm 60 của thế kỷ XX"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 10,
+      "text": "Trong thời kỳ quá độ đi lên chủ nghĩa xã hội, giai cấp công nhân...?",
+      "options": [
+        "Không còn bị bóc lột",
+        "Còn một phần bị bóc lột",
+        "Còn bị bóc lột",
+        "Còn bị bóc lột nhưng mức độ ít hơn trước đây"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 11,
+      "text": "Những xã hội nào thừa nhận chế độ dân chủ:",
+      "options": [
+        "Xã hội công xã nguyên thủy, chiếm hữu nô lệ",
+        "Xã hội chiếm hữu nô lệ, phong kiến",
+        "Xã hội chiếm hữu nô lệ, xã hội phong kiến, xã hội tư bản chủ nghĩa, xã hội xã hội chủ nghĩa",
+        "Xã hội chiếm hữu nô lệ, xã hội tư bản chủ nghĩa, xã hội xã hội chủ nghĩa"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 12,
+      "text": "Khi bắt tay vào xây dựng xã hội chủ nghĩa, thu nhập quốc dân tính theo đầu người của Liên Xô bằng bao nhiêu của Mỹ?",
+      "options": [
+        "1/15",
+        "1/20",
+        "2/22",
+        "1/25"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 13,
+      "text": "Trong tác phẩm tuyên ngôn của Đảng Cộng sản, C.Mác và Ph. Ăngghen đã khẳng định: 'tất cả các giai cấp khác đều suy tàn, tiêu vong cùng với sự phát triển của đại công nghiệp, còn giai cấp vô sản lại là... của bản thân nền đại công nghiệp'",
+      "options": [
+        "Sản phẩm",
+        "Thành tựu",
+        "Kết quả",
+        "Con đẻ"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 14,
+      "text": "Dân chủ xã hội chủ nghĩa mang bản chất của giai cấp...",
+      "options": [
+        "Công nhân",
+        "Công nhân, nông dân",
+        "Công nhân, nông dân và tri thức",
+        "Công nhân, nông dân và nhân dân lao động"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 15,
+      "text": "Năm 1985, sản lượng công nghiệp của Liên Xô bằng bao nhiêu phần trăm của Mỹ",
+      "options": [
+        "80%",
+        "85%",
+        "90%",
+        "95%"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 16,
+      "text": "Vào cuối năm 1980, số người có trình độ trung học và đại học ở Liên Xô là bao nhiêu?",
+      "options": [
+        "150 triệu người",
+        "155 triệu người",
+        "159 triệu người",
+        "164 triệu người"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 17,
+      "text": "Sứ mệnh lịch sử thế giới của giai cấp công nhân là...?",
+      "options": [
+        "Xóa bỏ chế độ tư hữu",
+        "Xóa bỏ chế độ tư hữu về tư liệu sản xuất",
+        "Xóa bỏ chế độ tư bản chủ nghĩa",
+        "Xóa bỏ nhà nước của giai cấp tư sản, xây dựng thành công chủ nghĩa xã hội và chủ nghĩa cộng sản"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 18,
+      "text": "Nhà nước pháp trị và nhà nước pháp quyền có điểm gì giống nhau:",
+      "options": [
+        "Dùng pháp luật để quản lý xã hội",
+        "Khẳng định quyền lực tối cao của pháp luật",
+        "Quan chức nhà nước do nhân dân bầu ra và bãi nhiệm",
+        "Khẳng định mối quan hệ trách nhiệm giữa nhà nước và công dân, công dân và nhà nước"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 19,
+      "text": "Sứ mệnh lịch sử của giai cấp công nhân vừa mang tính...vừa mang tính...?",
+      "options": [
+        "Giai cấp...dân tộc",
+        "Giai cấp...nhân dân",
+        "Dân tộc...quốc tế",
+        "Dân tộc...nhân loại"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 20,
+      "text": "Nhà nước xã hội chủ nghĩa mang...",
+      "options": [
+        "Bản chất giai cấp công nhân và nhân dân lao động",
+        "Bản chất giai cấp công nhân và nông dân",
+        "Bản chất giai cấp công nhân, tính quần chúng rộng rãi",
+        "Bản chất giai cấp công nhân, tính quần chúng rộng rãi và tính dân tộc sâu sắc"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 21,
+      "text": "Diện tích và dân số các nước thuộc địa và nửa thuộc địa vào năm 1919 là bao nhiêu:",
+      "options": [
+        "72% diện tích và 70% dân số",
+        "70% diện tích và 72% dân số",
+        "72% diện tích và 80% dân số",
+        "70% diện tích và 80% dân số"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 22,
+      "text": "Phong trào đấu tranh của giai cấp công nhân chuyển từ tự phát sang tự giác khi...?",
+      "options": [
+        "Có biểu tình, bãi công của công nhân",
+        "Có tổ chức công đoàn",
+        "Có lý luận chủ nghĩa xã hội khoa học",
+        "Có Đảng Cộng sản lãnh đạo"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 23,
+      "text": "Hệ thống chính trị xã hội chủ nghĩa ở Việt Nam hiện nay bao gồm:",
+      "options": [
+        "Đảng Cộng sản Việt Nam, nhà nước xã hội chủ nghĩa",
+        "Đảng Cộng sản Việt Nam, nhà nước xã hội chủ nghĩa, mặt trận tổ quốc Việt Nam",
+        "Đảng Cộng sản Việt Nam, nhà nước xã hội chủ nghĩa các tổ chức xã hội",
+        "Đảng Cộng sản Việt Nam, nhà nước xã hội chủ nghĩa và các tổ chức chính trị xã hội"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 24,
+      "text": "Chủ nghĩa xã hội đã có mấy lần khủng hoảng?",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 25,
+      "text": "Đảng cộng sản mang bản chất của giai cấp nào...?",
+      "options": [
+        "Giai cấp công nhân",
+        "Giai cấp công nhân và giai cấp nông dân",
+        "Giai cấp công nhân và nhân dân lao động",
+        "Giai cấp công nhân và dân tộc"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 26,
+      "text": "Điền vào chỗ trống: văn hóa là toàn bộ những giá trị....do con người sáng tạo ra bằng lao động và hoạt động thực tiễn trong quá trình lịch sử của mình",
+      "options": [
+        "Của cải vật chất",
+        "Tinh thần",
+        "Vật chất và tinh thần",
+        "Lịch sử"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 27,
+      "text": "Cuộc khủng hoảng chủ nghĩa xã hội lần đầu tiên diễn ra vào năm nào?",
+      "options": [
+        "Năm 1848",
+        "Năm 1870",
+        "Năm 1876",
+        "Năm 1890"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 28,
+      "text": "Quy luật khách quan cho sự ra đời của Đảng Cộng sản ở tất cả các nước là sự kết hợp...?",
+      "options": [
+        "Chủ nghĩa Mác - Lênin với phong trào công nhân",
+        "Chủ nghĩa Mác - Lênin với phong trào công nhân và phong trào yêu nước",
+        "Chủ nghĩa Mác - Lênin với phong trào công nhân và phong trào nông dân",
+        "Chủ nghĩa Mác - Lênin với phong trào công nhân và phong trào dân tộc"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 29,
+      "text": "Điền vào chỗ trống: con người xã hội chủ nghĩa là con người có tinh thần và năng lực xây dựng thành công chủ nghĩa xã hội; là con người lao động mới; là con người có tinh thần...; là con người có lối sống tình nghĩa, có tính cộng đồng cao?",
+      "options": [
+        "Yêu nước chân chính và tinh thần quốc tế trong sáng",
+        "Yêu nhà nước xã hội chủ nghĩa và tinh thần quốc tế vô sản",
+        "Yêu nước nồng nàn và tinh thần quốc tế vô tư",
+        "Yêu nước vô sản và tinh thần quốc tế xã hội chủ nghĩa"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 30,
+      "text": "Nguyên nhân sâu xa của sự sụp đổ chế độ xã hội chủ nghĩa ở Liên Xô và Đông Âu?",
+      "options": [
+        "Do kinh tế còn thấp kém",
+        "Do quan niệm giáo điều về chủ nghĩa xã hội và duy trì quá lâu mô hình chủ nghĩa xã hội bao cấp",
+        "Do kẻ địch chống phá quyết liệt",
+        "Do sự lãnh đạo không đúng đắn của Đảng"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 31,
+      "text": "Mâu thuẫn trong các nước tư bản chủ nghĩa phát triển hiện nay?",
+      "options": [
+        "Có xu hướng dịu đi so với trước đây",
+        "Như trước đây",
+        "Như trước đây, nhưng có những biểu hiện mới",
+        "Gay gắt hơn trước đây và có những biểu hiện mới"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 32,
+      "text": "Điền vào chỗ trống: gia đình văn hóa mới xã hội chủ nghĩa là gia đình được xây dựng, tồn tại và phát triển trên cơ sở...đồng thời tiếp thu những giá trị tiến bộ của nhân loại về gia đình?",
+      "options": [
+        "Giữ gìn và phát huy giá trị văn hóa tốt đẹp của dân tộc, xóa bỏ những yếu tố lạc hậu, những tàn tích của chế độ hôn nhân và gia đình phong kiến, tư bản chủ nghĩa",
+        "Giữ gìn và phát huy giá trị văn hóa tốt đẹp của dân tộc, xóa bỏ những yếu tố lạc hậu, những tàn tích của chế độ phong kiến, những tàn dư tư sản",
+        "Giữ gìn và phát huy những giá trị văn hóa tốt đẹp của dân tộc, xóa bỏ những tàn dư của xã hội phong kiến và tư sản",
+        "Giữ gìn và phát huy truyền thống của dân tộc, xóa bỏ những tàn dư của phong kiến và tư sản"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 33,
+      "text": "Đảng Cộng sản đại biểu cho lợi ích của giai cấp nào?",
+      "options": [
+        "Giai cấp công nhân",
+        "Giai cấp công nhân và giai cấp nông dân",
+        "Giai cấp công nhân và nhân dân lao động",
+        "Tất cả các giai cấp, và các tầng lớp nhân dân trong xã hội"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 34,
+      "text": "Đảng cộng sản tổ chức sinh hoạt theo nguyên tắc:",
+      "options": [
+        "Tự nguyện + tự quản",
+        "Tự nguyện + bình đẳng + cùng có lợi",
+        "Tập trung dân chủ + đấu tranh phê và tự phê + tập thể lãnh đạo, cá nhân phụ trách",
+        "Hiệp thương dân chủ + tôn trọng lẫn nhau"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 35,
+      "text": "Điền vào chỗ trống: nền văn hóa xã hội chủ nghĩa là nền văn hóa được xây dựng và phát triển trên nền tảng...do Đảng cộng sản lãnh đạo",
+      "options": [
+        "Hệ tư tưởng của giai cấp công nhân",
+        "Kinh tế xã hội chủ nghĩa",
+        "Kinh tế dựa trên chế độ công hữu về tư liệu sản xuất",
+        "Văn hóa dân tộc"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 36,
+      "text": "Số lượng đói nghèo và thất nghiệp hiện nay trên thế giới?",
+      "options": [
+        "1,2 tỷ người nghèo đói và 1 tỷ người thất nghiệp",
+        "1 tỷ người nghèo đói và 1,2 tỷ người thất nghiệp",
+        "1,5 tỷ người nghèo đói và 1,2 tỷ người thất nghiệp",
+        "2 tỷ người nghèo đói và 1,5 tỷ người thất nghiệp"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 37,
+      "text": "Nguyên nhân sâu xa của cuộc cách mạng xã hội chủ nghĩa là do:",
+      "options": [
+        "Sự nghèo khổ của giai cấp công nhân",
+        "Chiến tranh thế giới",
+        "Nội chiến",
+        "Tính chất xã hội hóa của lực lượng sản xuất"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 38,
+      "text": "Điền vào chỗ trống: dân tộc dùng để chỉ một cộng đồng người ổn định, bền vững hợp thành nhân dân một quốc gia...trong quá trình dựng nước và giữ nước.",
+      "options": [
+        "Có lãnh thổ chung, có quốc ngữ chung",
+        "Có lãnh thổ chung, có nền kinh tế thống nhất, quốc ngữ chung, có truyền thống văn hóa, truyền thống đấu tranh chung",
+        "Có lãnh thổ chung, có nền kinh tế thống nhất, quốc ngữ chung, có truyền thống văn hóa, truyền thống đấu tranh chung, có cùng một lịch sử chung",
+        "Có lãnh thổ chung, có nền kinh tế thống nhất, quốc ngữ chung, có truyền thống văn hóa, truyền thống đấu tranh chung, có quốc gia thống nhất"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 39,
+      "text": "GDP của Trung Quốc năm 2007 so với năm 1990 gấp bao nhiêu lần:",
+      "options": [
+        "8 lần",
+        "8,35 lần",
+        "8,38 lần",
+        "8,4 lần"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 40,
+      "text": "Mục tiêu của cuộc cách mạng xã hội chủ nghĩa là?",
+      "options": [
+        "Giai cấp công nhân đòi tăng lương, giảm giờ làm, đòi dân chủ mở rộng",
+        "Giai cấp công nhân đòi mở rộng dân chủ, giành lấy chính quyền về tay của giai cấp mình",
+        "Giai cấp công nhân giành lấy chính quyền và trở thành giai cấp dân tộc",
+        "Giai cấp công nhân giành lấy chính quyền, tập hợp quần chúng nhân dân xây dựng thành công xã hội mới - xã hội chủ nghĩa về mọi mặt"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 41,
+      "text": "Theo quan điểm của chủ nghĩa Mác - Lênin, những nguyên tắc cơ bản trong việc giải quyết vấn đề dân tộc là:",
+      "options": [
+        "Các dân tộc hoàn toàn bình đẳng, các dân tộc được quyền tự quyết, liên hiệp công nhân tất cả các dân tộc lại",
+        "Các dân tộc độc lập, có quyền tự quyết, hợp tác",
+        "Các dân tộc bình đẳng, hữu nghị đoàn kết, tiến bộ",
+        "Các dân tộc hợp tác, đoàn kết, tương trợ giúp đỡ lẫn nhau"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 42,
+      "text": "GDP Việt Nam năm 2007 so với năm 1990 gấp bao nhiêu lần:",
+      "options": [
+        "10 lần",
+        "10,2 lần",
+        "10,3 lần",
+        "10,4 lần"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 43,
+      "text": "Động lực của cuộc cách mạng xã hội chủ nghĩa:",
+      "options": [
+        "Giai cấp tư sản, giai cấp công nhân",
+        "Giai cấp tư sản, giai cấp công nhân, giai cấp nông dân",
+        "Giai cấp công nhân, giai cấp nông dân",
+        "Giai cấp công nhân, giai cấp nông dân, những người lao động khác"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 44,
+      "text": "Ở các nước phương Tây, dân tộc hình thành từ khi nào?",
+      "options": [
+        "Chế độ cộng sản nguyên thủy",
+        "Chế độ phong kiến",
+        "Chế độ tư bản chủ nghĩa",
+        "Chế độ xã hội chủ nghĩa"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 45,
+      "text": "Hiện nay ở Mỹ La tinh có bao nhiêu nước cánh tả nắm quyền?",
+      "options": [
+        "10",
+        "11",
+        "12",
+        "13"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 46,
+      "text": "Nội dung của cuộc cách mạng xã hội chủ nghĩa trên các lĩnh vực:",
+      "options": [
+        "Kinh tế, khoa học kỹ thuật, công nghệ",
+        "Kinh tế, chính trị - văn hóa tư tưởng",
+        "Kinh tế, khoa học kỹ thuật, công nghệ",
+        "Kinh tế, chính trị, văn học nghệ thuật"
+      ],
+      "correctAnswer": 1
+    }
+  ]
+}

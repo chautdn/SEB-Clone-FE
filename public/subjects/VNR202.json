@@ -1,0 +1,176 @@
+{
+  "subject": "VNR202",
+  "title": "Lịch sử Đảng Cộng sản Việt Nam",
+  "questions": [
+    {
+      "id": 1,
+      "text": "Một trong những bài học về kinh tế mà Đảng rút ra trong 10 năm đổi mới đất nước 1986-1996 là",
+      "options": [
+        "Xây dựng kinh tế bao cấp",
+        "Xây dựng kinh tế Hợp tác xã",
+        "Xây dựng kinh tế tư nhân",
+        "Xây dựng nền kinh tế hàng hóa nhiều thành phần vận hành theo cơ chế thị trường"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 2,
+      "text": "Cuộc kháng chiến chống thực dân Pháp xâm lược của nhân dân Đông Dương (1953-1954) kết thúc bằng giải pháp",
+      "options": ["Chính trị", "Quân sự", "Kinh tế", "Văn hóa"],
+      "correctAnswer": 0
+    },
+    {
+      "id": 3,
+      "text": "Sau Cách mạng tháng Tám đến 1954, kẻ thù chính của nhân dân Việt Nam là",
+      "options": ["Pháp", "Anh", "Mỹ", "Trung Quốc"],
+      "correctAnswer": 0
+    },
+    {
+      "id": 4,
+      "text": "Đại hội đại biểu toàn quốc lần thứ III của Đảng được tổ chức tại",
+      "options": ["Sài Gòn", "Hà Nội", "Tân Trào", "Hóc Môn"],
+      "correctAnswer": 1
+    },
+    {
+      "id": 5,
+      "text": "Điểm khác biệt về phương pháp đấu tranh của thời kì 1936-1939 so với thời kì 1930-1931 là",
+      "options": [
+        "Chính trị và vũ trang",
+        "Nghị trường và đấu tranh báo chí",
+        "Đấu tranh chính trị",
+        "Ngoại giao với vận động quần chúng"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 6,
+      "text": "Đại hội nào được đánh giá là Đại hội đổi mới đất nước?",
+      "options": [
+        "Đại hội IV 1976",
+        "Đại hội V 1982",
+        "Đại hội VI 1986",
+        "Đại hội VII 1991"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 7,
+      "text": "Cách mạng tháng Mười Nga thành công (1917) và Quốc tế Cộng sản ra đời (1919) có ý nghĩa",
+      "options": [
+        "Đánh dấu sự thành công của cách mạng vô sản trên thế giới",
+        "Thức tỉnh phong trào đấu tranh của giai cấp công nhân ở các nước đế quốc",
+        "Thúc đẩy cuộc đấu tranh giai cấp ở các nước thuộc địa, phụ thuộc",
+        "Thức tỉnh phong trào giải phóng dân tộc ở các nước thuộc địa, phụ thuộc"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 8,
+      "text": "Đặc điểm nổi bật của nước ta sau 1954 là",
+      "options": [
+        "Đánh đuổi thực dân Pháp và can thiệp Mỹ xâm lược, giành độc lập dân tộc",
+        "Cả nước quá độ đi lên chủ nghĩa xã hội",
+        "Phát triển chế độ dân chủ nhân dân, gây cơ sở cho chủ nghĩa xã hội",
+        "Tiến hành đồng thời cách mạng xã hội chủ nghĩa ở miền Bắc và cách mạng dân tộc dân chủ nhân dân ở miền Nam"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 9,
+      "text": "Hội nghị Trung ương Đảng lần thứ 11 tháng 03 năm 1965 và Hội nghị Trung ương Đảng lần thứ 12 tháng 12 năm 1965 đề ra khẩu hiệu chung của nhân dân cả nước là",
+      "options": [
+        "Tất cả để đánh thắng giặc Mỹ xâm lược",
+        "Tất cả để thống nhất nước nhà",
+        "Tất cả vì miền Nam ruột thịt",
+        "Các phương án trả lời đều đúng"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 10,
+      "text": "Khi nói về triển vọng của cuộc kháng chiến chống Pháp, Đảng xác định trong Đường lối kháng chiến là",
+      "options": [
+        "Mặc dù lâu dài, gian khổ, khó khăn song nhất định thắng lợi",
+        "Mặc dù phải hy sinh to lớn đến đâu nhưng nhất định sẽ thành công",
+        "Mặc dù bị bao vây và chưa được nước nào trên thế giới công nhận, song nhất định thắng lợi",
+        "Nhờ có sự hy sinh to lớn của dân tộc nên cuộc kháng chiến sẽ thành công"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 11,
+      "text": "Chiến tranh thế giới thứ II nổ ra vào thời gian nào?",
+      "options": ["1937", "1938", "1939", "1940"],
+      "correctAnswer": 2
+    },
+    {
+      "id": 12,
+      "text": "Ngày 17/2/1979, quân đội nước nào tấn công biên giới phía Bắc nước ta?",
+      "options": ["Mỹ", "Khơ-me Đỏ", "Trung Quốc", "Pháp"],
+      "correctAnswer": 2
+    },
+    {
+      "id": 13,
+      "text": "Tổng Bí thư của Đảng được bầu tại Hội nghị Trung ương tháng 10/1930 là",
+      "options": ["Trần Phú", "Lê Hồng Phong", "Hà Huy Tập", "Nguyễn Văn Cừ"],
+      "correctAnswer": 0
+    },
+    {
+      "id": 14,
+      "text": "Pháp chấp nhận đàm phán với Việt Nam ở Hội nghị Giơ-ne-vơ năm 1954 về Đông Dương vì",
+      "options": [
+        "Sức ép của Liên Xô",
+        "Bị thất bại ở Điện Biên Phủ",
+        "Dư luận nhân dân thế giới phản đối",
+        "Pháp sợ Trung Quốc đưa quân sang giúp đỡ Việt Nam"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 15,
+      "text": "Mặt trận dân tộc thống nhất phản đế Đông Dương được thành lập vào thời gian nào?",
+      "options": ["10-1930", "5-1935", "11-1939", "5-1941"],
+      "correctAnswer": 2
+    },
+    {
+      "id": 16,
+      "text": "Từ 1961-1965, Mỹ thực hiện loại hình chiến lược nào ở miền Nam Việt Nam?",
+      "options": [
+        "Chiến tranh đơn phương",
+        "Chiến tranh đặc biệt",
+        "Chiến tranh cục bộ",
+        "Việt Nam hóa chiến tranh"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 17,
+      "text": "Giai cấp công nhân Việt Nam ra đời từ:",
+      "options": [
+        "Cuộc khai thác thuộc địa lần thứ nhất của thực dân Pháp",
+        "Cuộc khai thác thuộc địa lần thứ hai của thực dân Pháp",
+        "Cuộc xâm lược lần thứ nhất của thực dân Pháp",
+        "Cuộc xâm lược lần thứ hai của thực dân Pháp"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 18,
+      "text": "Mặt trận Dân tộc giải phóng miền Nam Việt Nam được thành lập ở đâu?",
+      "options": ["Bến Tre", "Tây Ninh", "Bình Định", "Tây Nguyên"],
+      "correctAnswer": 1
+    },
+    {
+      "id": 19,
+      "text": "Mô hình kinh tế thị trường định hướng xã hội chủ nghĩa ở nước ta được chính thức nêu ra ở Đại hội nào của Đảng?",
+      "options": ["Đại hội VI", "Đại hội VII", "Đại hội VIII", "Đại hội IX"],
+      "correctAnswer": 3
+    },
+    {
+      "id": 20,
+      "text": "Việt Nam chính thức trở thành thành viên của tổ chức WTO vào thời gian nào?",
+      "options": ["11/1/2006", "11/1/2007", "11/1/2008", "11/1/2009"],
+      "correctAnswer": 1
+    }
+  ]
+}
